@@ -1,0 +1,24 @@
+classDiagram
+
+class Student {
+    -String name
+    -int rollNumber
+    -double marks
+    +Student(String name, int rollNumber, double marks)
+    +getName() String
+    +getRollNumber() int
+    +getMarks() double
+}
+
+class ResultCalculator {
+    +ResultCalculator()
+    +calculateGrade(double marks) String
+}
+
+class Main {
+    +Main()
+    +main(String[] args) void
+}
+
+Main ..> Student : creates object
+Main ..> ResultCalculator : uses
